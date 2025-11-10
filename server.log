@@ -1,0 +1,96 @@
+$ next dev --turbopack
+   ▲ Next.js 15.5.3 (Turbopack)
+   - Local:        http://localhost:3000
+   - Network:      http://169.254.0.21:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1602ms
+ ○ Compiling / ...
+ ✓ Compiled / in 5.7s
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 4704ms
+ GET / 200 in 7409ms
+ ⚠ Cross origin request detected from portfolio-site-4.lindy.site to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ ✓ Compiled /favicon.ico in 469ms
+ GET /favicon.ico 200 in 806ms
+ ✓ Compiled in 444ms
+ ✓ Compiled / in 50ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 440ms
+ GET / 200 in 270ms
+ ✓ Compiled in 329ms
+ ✓ Compiled / in 35ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 517ms
+ GET / 200 in 291ms
+ ✓ Compiled in 350ms
+ ✓ Compiled / in 40ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 546ms
+ GET / 200 in 319ms
+ ✓ Compiled in 414ms
+ ✓ Compiled / in 44ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 611ms
+ GET / 200 in 313ms
+ ✓ Compiled in 337ms
+ ✓ Compiled in 823ms
+ ✓ Compiled / in 46ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 635ms
+ GET / 200 in 392ms
+ ✓ Compiled in 318ms
+ ✓ Compiled in 299ms
+ ✓ Compiled / in 42ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 701ms
+ GET / 200 in 441ms
+ GET / 200 in 973ms
+ ✓ Compiled in 481ms
+ ✓ Compiled in 367ms
+ ✓ Compiled in 377ms
+ ✓ Compiled in 337ms
+ ✓ Compiled in 320ms
+ ✓ Compiled in 690ms
+ ✓ Compiled / in 74ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 851ms
+ GET / 200 in 363ms
+ GET /favicon.ico 200 in 281ms
+ GET / 200 in 365ms
+ ✓ Compiled in 281ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 175ms
+ GET / 200 in 112ms
+ ✓ Compiled in 241ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 198ms
+ GET / 200 in 177ms
+ ✓ Compiled in 452ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 586ms
+ ✓ Compiled in 381ms
+ ✓ Compiled in 433ms
+ ✓ Compiled / in 42ms
+ ⚠ metadataBase property in metadata export is not set for resolving social open graph or twitter images, using "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+ GET / 200 in 202ms
+ GET / 200 in 656ms
+ GET / 200 in 251ms
+ ○ Compiling /blog/[id] ...
+ ✓ Compiled /blog/[id] in 605ms
+ GET /blog/1 200 in 1526ms
+ GET / 200 in 291ms
+ ○ Compiling /blog ...
+ ✓ Compiled /blog in 809ms
+ GET /blog 200 in 1026ms
+ GET /blog/1 200 in 171ms
+ GET / 200 in 279ms
+ GET /favicon.ico 200 in 326ms
+ GET / 200 in 266ms
+ GET / 200 in 273ms
